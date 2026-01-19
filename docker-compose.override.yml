@@ -1,0 +1,5 @@
+services:
+  scheduler:
+    volumes:
+      - D:/datasetUvas3D:/mnt/datasetUvas3D 
+      - D:/orquestadorBayas/shared_vol:/mnt/shared_vol
